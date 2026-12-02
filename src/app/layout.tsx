@@ -5,6 +5,7 @@ import { SpeedInsights } from "@vercel/speed-insights/next";
 import { SiteFooter } from "@/components/site/footer";
 import { SiteHeader } from "@/components/site/header";
 import { JsonLd } from "@/components/site/json-ld";
+import { PublicNotificationModal } from "@/components/site/notification-modal";
 import { ThemeProvider } from "@/components/site/theme-provider";
 import { createMetadata, organizationJsonLd, personJsonLd } from "@/lib/site";
 import "./globals.css";
@@ -46,6 +47,7 @@ export default function RootLayout({
             <main className="flex-1">{children}</main>
             <SiteFooter />
           </div>
+          <PublicNotificationModal />
         </ThemeProvider>
         <Analytics />
         <SpeedInsights />

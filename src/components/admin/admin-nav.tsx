@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpen, FileQuestion, FileText, Images, LayoutDashboard, PlayCircle, Settings, ShieldCheck, Library } from "lucide-react";
+import { Bell, BookOpen, FileQuestion, FileText, Images, LayoutDashboard, PlayCircle, Settings, ShieldCheck, Library } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const navItems = [
@@ -18,6 +18,7 @@ const navItems = [
   { label: "Courses", href: "/admin/courses", icon: FileText },
   { label: "Classes", href: "/admin/classes", icon: PlayCircle },
   { label: "New Class", href: "/admin/classes/new", icon: PlayCircle },
+  { label: "Notifications", href: "/admin/notifications", icon: Bell },
   { label: "Settings", href: "/admin/settings", icon: Settings },
 ];
 
